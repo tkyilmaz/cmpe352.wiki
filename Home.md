@@ -1,1 +1,8 @@
-My name is Tuna. I live in Istanbul. I've graduated from Istanbul Erkek Lisesi. I study Computer Engineering at Bogazici University. I do volunteer work and I am a board member of a youth organization whose objective is helping kids with social and economic disadvantages.
+I am junior Computer Engineering student at Bogazici University. 
+
+## Languages
+Java, C++, Python, PHP
+
+## Contact Me
+tuna.yilmaz@boun.edu.tr
+tunakaganyilmaz@hotmail.com
